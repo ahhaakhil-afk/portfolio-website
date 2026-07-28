@@ -1,9 +1,9 @@
 export const config = {
     developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        name: "Akhil",
+        fullName: "Akhil J M",
+        title: "Creative Wedding Designer | Experience Curator",
+        description: "Curating minimal, immersive environments that speak through form and light."
     },
     social: {
         github: "red1-for-hek",
